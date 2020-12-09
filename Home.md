@@ -9,9 +9,13 @@ Mais nos potentiels clients sont toutes les personnes voulant jouer au jeu et po
 ### Glossaire
 
 UML : Langage de Modélisation Unifié (en: Unified Modeling Language)
+
 MVP : Produit minimum viable (en: minimum viable product)
+
 Agile : Les méthodes agiles caractérisent un mode de gestion des projets informatiques privilégiant le dialogue entre toutes les parties prenantes, clients, utilisateurs, développeurs et autres professionnels du projet, la souplesse en cours de réalisation, la capacité à modifier les plans et la rapidité de livraison.
+
 Sprint : On entend par sprint des itérations de courtes durées décomposant un processus de développement souvent complexe afin de le rendre plus simple et plus facile à réadapter et à améliorer en fonction du résultat des évaluations intermédiaires.
+
 Pair Programming : programmation par pairs est une méthode de travail dans laquelle deux développeurs travaillent ensemble sur un même poste de travail.
 
 ### Présentation du Projet
