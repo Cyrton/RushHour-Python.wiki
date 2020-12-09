@@ -1,4 +1,4 @@
-# ### Projet Python
+# Projet Python
 ## RushHour
 
 ### # Présentation Client
@@ -6,7 +6,7 @@
 Notre projet de jeu “RushHour” est réalisé dans le cadre d’un de nos cours, nous n’avons donc pas de réel client. 
 Mais nos potentiels clients sont toutes les personnes voulant jouer au jeu et possédant un ordinateur.
 
-### # Glossaire
+### Glossaire
 
 UML : Langage de Modélisation Unifié (en: Unified Modeling Language)
 MVP : Produit minimum viable (en: minimum viable product)
@@ -14,7 +14,7 @@ Agile : Les méthodes agiles caractérisent un mode de gestion des projets infor
 Sprint : On entend par sprint des itérations de courtes durées décomposant un processus de développement souvent complexe afin de le rendre plus simple et plus facile à réadapter et à améliorer en fonction du résultat des évaluations intermédiaires.
 Pair Programming : programmation par pairs est une méthode de travail dans laquelle deux développeurs travaillent ensemble sur un même poste de travail.
 
-### # Présentation du Projet
+### Présentation du Projet
 Le choix de notre projet est le suivant : nous avons décidé de réaliser le jeu “RushHour” qui est un jeu assez connu. 
 
 Celui-ci consiste à faire sortir une voiture rouge d’un carré contenant d’autres voitures lui bloquant la sortie, en les bougeant horizontalement ou verticalement vous arriverez à faire sortir la voiture rouge du carré et gagner la partie. 
@@ -29,24 +29,24 @@ Il pourra aussi sauvegarder son avancement pour reprendre sa partie plus tard ou
 
 
 
-### # Objectif Client
+### Objectif Client
 L’objectif est de permettre à toute personne voulant jouer au jeu et possédant un ordinateur de pouvoir le faire de manière simple.
 Que l’utilisateur ait une expérience de jeu sans bug et qu’il s’amuse avant toute chose c’est ce que nous recherchons lors d’un jeu.
 
-### # Intervenant
+### Intervenant
 Nos professeurs pour notre évaluation et nous même PERDAENS Martin et TONGRES Cyril responsable de ce projet.
  
-### # Cible/Utilisateurs
+### Cible/Utilisateurs
 Le jeu cible toutes les tranches d'âge de personnes étant capables d’utiliser et ayant un ordinateur. 
 
-# Méthodologie de travail
+### Méthodologie de travail
 Pour ce projet, nous allons travailler de manière “agile” en se fixant des petits objectifs comme des “users stories” et nous allons les implémenter petit à petit. 
 
 Nous aurons aussi des contacts réguliers avec notre client sous forme sprint review à la fin de chaque sprint (un sprint durera 2 semaines). Cela aura pour but de lui faire des démos régulièrement et savoir ce qui lui convient ou non. 
 
 Nous réaliserons aussi des séances de peer programming afin de ne pas coder chacun dans notre coin avec la situation actuelle et garder un contact fréquent au sein du groupe.
 
-### # Planification
+### Planification
 Le projet se déroule sur environ 2 mois comme nous nous disons agile cette période peut être variable tout cela n’est qu’une estimation de la charge de travail à réaliser.
 
 La date de fin du projet est prévue pour le 25 décembre.
@@ -61,7 +61,7 @@ Remise du projet pour les vacances de Noël.
 
 
 
-### # Fonctionnalitées
+### Fonctionnalitées
 Pouvoir jouer au jeu.
 lancer le jeu
 s’identifier via un pseudo
@@ -77,7 +77,7 @@ Voir son score dans un classement et le comparer avec celui d’autres personnes
 Grâce à un menu déroulant pouvoir sélectionner le type de comparaison, par niveau ou général 
 Pouvoir supprimer une de ses sauvegardes.
 
-### # Contraintes
+### Contraintes
 Le projet doit être et sera réalisé dans le langage python version 3.x.
 Pouvoir interagir un minimum avec le jeu en console et avec une interface graphique.
 Le fait de ne pas avoir de réel client nous rend dans un travail assez flou où nous devons définir nos propres objectifs au niveau fonctionnalités du projet.
@@ -99,7 +99,7 @@ Le fait de ne pas avoir de réel client nous rend dans un travail assez flou où
 
 
 
-### # Le diagramme UML
+### Le diagramme UML
 
 
 
@@ -158,7 +158,7 @@ Entre les class User et GameLevel, nous avons une association puisque la class u
 
 
 
-### # Le diagramme d'architecture
+### Le diagramme d'architecture
 
 
 
