@@ -1,7 +1,7 @@
 # Projet Python
 ## RushHour
 
-### # Présentation Client
+### Présentation Client
 
 Notre projet de jeu “RushHour” est réalisé dans le cadre d’un de nos cours, nous n’avons donc pas de réel client. 
 Mais nos potentiels clients sont toutes les personnes voulant jouer au jeu et possédant un ordinateur.
@@ -105,9 +105,9 @@ Le fait de ne pas avoir de réel client nous rend dans un travail assez flou où
 
 
 Dans notre UML nous pouvons apercevoir trois class:
-User
-GameLevel
-vehicules 
+User, GameLevel, vehicules 
+
+![](https://cdn.discordapp.com/attachments/765858190926938122/786174426780663858/unknown.png)
 
 La class User correspond à tout ce qui concerne les utilisateurs donc son pseudo et un historique de ses sauvegardes.
 Dans celle-ci nous avons trois méthodes (fonctions):
@@ -160,7 +160,7 @@ Entre les class User et GameLevel, nous avons une association puisque la class u
 
 ### Le diagramme d'architecture
 
-
+![](https://cdn.discordapp.com/attachments/765858190926938122/786174185184952320/unknown.png)
 
 Le joueur arrive sur la page d'accueil du jeu
 Il a ensuite la possibilité d’accéder à sa page profil ou au classement du jeu
