@@ -176,5 +176,5 @@ A chaque niveau, il y aura une sauvegarde automatique qui enverra les informatio
 
 A la fin du dernier niveau, il retourne à la page d'accueil où il peut relancer une nouvelle partie.
 
-Les sauvegardes se feront à la demande du joueur ou se feront à la fin des niveaux de manière automatique quand on passera au niveau suivant.
+Les sauvegardes se feront à la fin des niveaux de manière automatique quand on passera au niveau suivant.
 
